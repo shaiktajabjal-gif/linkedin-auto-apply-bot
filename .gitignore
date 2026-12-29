@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.py[cod]
+*.log
+apply_log.txt
+venv/
+.venv/
+chromedriver*
